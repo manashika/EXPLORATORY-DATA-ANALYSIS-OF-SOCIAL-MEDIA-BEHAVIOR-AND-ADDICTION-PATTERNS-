@@ -1,157 +1,143 @@
-# Exploratory Data Analysis of Social Media Behavior and Addiction Patterns
+# 📱 Social Media Behavior & Addiction Patterns
 
-## 📌 Project Overview
+**Exploring digital habits, platform preferences, and addiction patterns through Python.**
 
-Social media has become an important part of everyday life. However, excessive usage can affect productivity, time management, and personal well-being.
+---
 
-This project focuses on analyzing social media usage patterns and understanding the factors associated with social media addiction.
+## About the Project
 
-Using Exploratory Data Analysis (EDA), I explored user demographics, platform preferences, viewing habits, satisfaction levels, and addiction patterns to identify meaningful trends and relationships in the dataset.
+How does social media influence the way people spend their time online?
 
-## 🎯 Project Objectives
+This project explores social media usage behavior through Exploratory Data Analysis (EDA). It examines user demographics, platform preferences, viewing habits, and addiction levels to discover patterns hidden within the data.
 
-- Analyze social media usage patterns across different age groups and professions.
-- Understand user preferences for different social media platforms.
-- Explore the relationship between time spent and addiction levels.
-- Examine how video categories and watch reasons relate to addiction.
-- Compare social media behavior across different professions.
-- Identify meaningful patterns through statistical analysis and visualization.
+The analysis uses Python to transform raw data into meaningful visual insights.
 
-## 📊 Dataset Information
+## Project at a Glance
 
-The project uses the **Time Wasters on Social Media** dataset.
-
-| Description | Details |
+| Category | Information |
 |---|---|
-| Total Records | 1,000 |
-| Total Features | 14 |
-| Numerical Features | 7 |
-| Categorical Features | 7 |
-| Missing Values | 0 |
-| Duplicate Records | 0 |
-| Target Variable | Addiction Level |
+| Project Type | Exploratory Data Analysis |
+| Domain | Social Media Analytics |
+| Dataset Size | 1,000 Records |
+| Number of Features | 14 |
+| Main Attribute | Addiction Level |
+| Programming Language | Python |
+| Environment | Jupyter Notebook |
 
-### Dataset Attributes
+## What I Explored
 
-- UserID
-- Age
-- Gender
-- Location
-- Profession
-- Platform
-- Total Time Spent
-- Video Category
-- Time Spent On Video
-- Number of Videos Watched
-- Frequency
-- Satisfaction
-- Watch Reason
-- Addiction Level
-
-## 🛠️ Technologies & Libraries Used
-
-| Technology | Purpose |
+| Analysis Area | Focus |
 |---|---|
-| Python | Programming language |
-| Pandas | Data manipulation and analysis |
-| NumPy | Numerical operations |
-| Matplotlib | Data visualization |
-| Seaborn | Statistical visualization |
-| Jupyter Notebook | Development environment |
+| User Demographics | Age, gender, and location |
+| Digital Habits | Usage frequency and viewing time |
+| Platform Preferences | Platform and video category comparisons |
+| Addiction Patterns | Addiction levels across user groups |
+| User Behavior | Reasons for watching content |
+| Satisfaction | Relationship between satisfaction and addiction levels |
 
-## 🔍 Project Workflow
-
-**1. Data Loading**
-- Imported the dataset using Pandas.
-- Examined the dataset using `head()`, `tail()`, and `shape`.
-
-**2. Data Inspection**
-- Checked column names and data types.
-- Used `info()` and `describe()` to understand the dataset.
-- Examined numerical and categorical variables.
-
-**3. Data Cleaning**
-- Checked for missing values.
-- Checked duplicate records.
-- Corrected location spelling inconsistencies (Barzil to Brazil).
-- Standardized profession naming (driver to Driver).
-
-**4. Exploratory Data Analysis**
-- Performed descriptive statistical analysis.
-- Used `value_counts()` to examine categorical distributions.
-- Applied `groupby()` and aggregation operations to compare user behavior.
-
-**5. Data Visualization**
-- Created pie charts, bar plots, scatter plots, and heatmaps.
-- Compared addiction levels across different platforms, professions, and usage patterns.
-
-## 📈 Analysis & Visualizations
-
-The following analyses were performed:
-
-1. **Gender Distribution:** Analyzed the distribution of male and female social media users using a pie chart.
-
-2. **Location vs Addiction Level:** Compared addiction levels across different geographical locations.
-
-3. **Video Category vs Platform:** Examined addiction levels across different video categories on Instagram, Facebook, YouTube, and TikTok.
-
-4. **Frequency of Usage:** Compared average time spent and addiction levels based on usage frequency.
-
-5. **Watch Reason vs Addiction:** Explored how different reasons for watching content relate to addiction levels.
-
-6. **Profession vs Addiction:** Compared addiction levels across different professions.
-
-7. **Manager vs Driver Comparison:** Analyzed differences in addiction levels between managers and drivers based on their reasons for watching videos.
-
-8. **Satisfaction vs Addiction:** Used a scatter plot to explore the relationship between user satisfaction and addiction levels.
-
-9. **Manager Content Preferences:** Analyzed video category preferences of managers across different social media platforms using pie charts.
-
-10. **Driver Content Preferences:** Examined video category preferences of drivers across different platforms.
-
-11. **Frequency vs Watch Reason:** Explored addiction levels based on usage frequency and reasons for watching content.
-
-12. **Profession vs Platform:** Created a heatmap to compare average addiction levels across professions and social media platforms.
-
-## 💡 Key Findings
-
-- Users aged 18–30 represented the largest age group in the dataset.
-- TikTok recorded the highest total time spent among the platforms examined.
-- Instagram and Facebook showed comparatively higher addiction levels in the platform comparison.
-- Evening and nighttime usage showed higher addiction levels in the documented analysis.
-- Students, managers, and drivers showed higher addiction scores among the professions examined.
-- Cashiers recorded the highest average screen time in the documented analysis.
-- Boredom and habit were identified as common reasons for prolonged social media usage.
-- The relationship between satisfaction and addiction was explored through scatter plot analysis.
-
-## 🎓 Learning Outcomes
-
-Through this project, I gained practical experience in:
-
-- Working with real-world structured datasets.
-- Data cleaning and preprocessing using Pandas.
-- Performing exploratory and statistical data analysis.
-- Using groupby operations and aggregations.
-- Creating meaningful visualizations using Matplotlib and Seaborn.
-- Comparing patterns across different demographic and behavioral groups.
-- Interpreting data and communicating analytical findings.
-
-## 🚀 Future Enhancements
-
-- Build machine learning models to explore addiction risk prediction.
-- Perform sentiment analysis on social media content.
-- Develop interactive dashboards using Power BI or Tableau.
-- Explore user segmentation based on social media usage patterns.
-
-## 📁 Repository Structure
+## Analysis Workflow
 
 ```text
-Social-Media-Behavior-and-Addiction-Patterns/
+        Raw Dataset
+             |
+             ▼
+       Data Inspection
+             |
+             ▼
+        Data Cleaning
+             |
+             ▼
+   Exploratory Data Analysis
+             |
+             ▼
+   Statistical Exploration
+             |
+             ▼
+      Data Visualization
+             |
+             ▼
+      Key Observations
+```
+
+## Interesting Discoveries
+
+Some notable observations from the analysis:
+
+- **Age:** The 18–30 age group represents the largest group in the dataset.
+- **Platform:** TikTok has the highest total time spent among the platforms analyzed.
+- **Addiction:** Instagram and Facebook show comparatively higher addiction levels.
+- **Usage Timing:** Evening and nighttime usage show higher activity patterns.
+- **Profession:** Students, managers, and drivers exhibit comparatively higher addiction scores.
+- **Screen Time:** Cashiers record the highest average screen time.
+- **Usage Reasons:** Boredom and habit are common reasons for social media usage.
+
+*These findings represent observations from the dataset and do not establish cause-and-effect relationships.*
+
+## Tools & Technologies
+
+- **Python** – Core programming language
+- **Pandas & NumPy** – Data handling and numerical analysis
+- **Matplotlib & Seaborn** – Data visualization and statistical plots
+- **Jupyter Notebook** – Interactive analysis environment
+
+## 📁 Project Structure
+
+```text
+EXPLORATORY-DATA-ANALYSIS-OF-SOCIAL-MEDIA-BEHAVIOR-AND-ADDICTION-PATTERNS/
 │
 ├── README.md
 ├── FINAL_EDA.ipynb
-│
-└── dataset/
-    └──Social Media.csv
+└── 
+```
 
-*This project was completed as part of my First Semester Project Based Assessment.*
+## Getting Started
+
+**1. Clone the repository**
+
+```bash
+git clone https://github.com/manashika/Social-Media-Behavior-and-Addiction-Patterns.git
+```
+
+**2. Navigate to the project directory**
+
+```bash
+cd Social-Media-Behavior-and-Addiction-Patterns
+```
+
+**3. Install the required libraries**
+
+```bash
+pip install pandas numpy matplotlib seaborn jupyter
+```
+
+**4. Open the Jupyter Notebook**
+
+```bash
+jupyter notebook FINAL_EDA.ipynb
+```
+
+You can also upload the notebook to Google Colab to explore the analysis.
+
+## Future Scope
+
+The project can be extended through:
+
+- Developing machine learning models for addiction-level prediction.
+- Applying user segmentation techniques to identify behavioral groups.
+- Performing sentiment analysis on social media-related data.
+- Building interactive dashboards for better visualization.
+- Exploring time-based trends in social media usage.
+
+## Conclusion
+
+This project demonstrates how Exploratory Data Analysis can help understand social media usage patterns and uncover behavioral insights. Through data cleaning, statistical exploration, comparisons, and visualizations, the analysis provides a better understanding of the factors associated with social media addiction levels.
+
+---
+
+## Thank You for Exploring!
+
+Thank you for taking the time to explore this project. Feel free to review the Jupyter Notebook for the complete analysis, visualizations, and key insights.
+
+Let's Connect
+[GitHub](https://github.com/manashika) · [LinkedIn](https://linkedin.com/in/manashika)
+---
