@@ -138,6 +138,6 @@ This project demonstrates how Exploratory Data Analysis can help understand soci
 
 Thank you for taking the time to explore this project. Feel free to review the Jupyter Notebook for the complete analysis, visualizations, and key insights.
 
-Let's Connect
+## Let's Connect
 [GitHub](https://github.com/manashika) · [LinkedIn](https://linkedin.com/in/manashika)
 ---
